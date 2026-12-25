@@ -4,15 +4,15 @@
 cask "cantica" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.68"
+  version "0.2.70"
 
   on_arm do
-    sha256 "e08828f0580f62fae55270440a99d6290bd6ad21830cf5866880ddd12b6e1f9d"
+    sha256 "fbdb71c699430cce19613d2fe8da93f2056295643296925b56c49545744b6895"
 
     url "https://github.com/gowthamrajum/lumen-presenter/releases/download/v#{version}/Cantica-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "d64d744a523fe0b1d2fa5feb25cba892cb7fa0d30257aea07dfde6858addf89d"
+    sha256 "9bdaaa57ab510eea5e9f365ab05adc99f32e3aeb666d6c188b6513dcf09cb064"
 
     url "https://github.com/gowthamrajum/lumen-presenter/releases/download/v#{version}/Cantica-#{version}.dmg"
   end
